@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" rx="16" fill="#0a0e16"/>
+  <rect x="1" y="1" width="958" height="538" rx="15" stroke="#1f2d42" stroke-width="2"/>
+  <rect x="34" y="34" width="430" height="472" rx="12" fill="#111827" stroke="#26354d"/>
+  <text x="58" y="68" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#67e8f9">Demuxed Multi-Audio Pipeline</text>
+  <rect x="58" y="92" width="382" height="68" rx="9" fill="#0d1522" stroke="#06b6d4" stroke-opacity="0.55"/>
+  <text x="76" y="120" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">a0 · THA · Thai Dub</text>
+  <text x="76" y="142" font-family="Consolas, monospace" font-size="11" fill="#6ee7b7">AAC-LC 2.0 · EBU R128 -16 LUFS · DEFAULT</text>
+  <rect x="58" y="176" width="382" height="68" rx="9" fill="#0d1522" stroke="#26354d"/>
+  <text x="76" y="204" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">a1 · JPN · Japanese Master</text>
+  <text x="76" y="226" font-family="Consolas, monospace" font-size="11" fill="#93c5fd">FLAC → AAC 5.1 · 320 kbps · Demuxed fMP4</text>
+  <rect x="58" y="260" width="382" height="68" rx="9" fill="#0d1522" stroke="#26354d"/>
+  <text x="76" y="288" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">a2 · ENG · English Dub</text>
+  <text x="76" y="310" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">Stream Copy AAC · Zero Re-encode Loss</text>
+  <rect x="58" y="352" width="382" height="126" rx="9" fill="#09101a" stroke="#1e293b"/>
+  <text x="76" y="382" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#e2e8f0">Sidecar Audio &amp; Loudness</text>
+  <text x="76" y="408" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">+ External .mka/.flac/.aac import</text>
+  <text x="76" y="432" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">+ Smart language filters (TH / JP / EN)</text>
+  <text x="76" y="456" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">+ Optional loudnorm normalization</text>
+  <rect x="496" y="34" width="430" height="472" rx="12" fill="#111827" stroke="#26354d"/>
+  <text x="520" y="68" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#6ee7b7">Subtitles: VTT / ASS / PGS + Fonts</text>
+  <rect x="520" y="92" width="382" height="80" rx="9" fill="#0d1d18" stroke="#10b981" stroke-opacity="0.6"/>
+  <text x="538" y="120" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">sub_tha_0 · ASS + WebVTT</text>
+  <text x="538" y="142" font-family="Consolas, monospace" font-size="11" fill="#6ee7b7">Full \t(...) keyframes + Collision Stacking</text>
+  <text x="538" y="160" font-family="Consolas, monospace" font-size="10.5" fill="#94a3b8">fonts/ extracted (.ttf / .otf FontFace)</text>
+  <rect x="520" y="188" width="382" height="80" rx="9" fill="#151b2b" stroke="#3b82f6" stroke-opacity="0.55"/>
+  <text x="538" y="216" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">sub_eng_1 · Blu-ray PGS Bitmap</text>
+  <text x="538" y="238" font-family="Consolas, monospace" font-size="11" fill="#93c5fd">pgs.json + PNG cues · Dual PGS overlay</text>
+  <text x="538" y="256" font-family="Consolas, monospace" font-size="10.5" fill="#94a3b8">Auto-composited into 4K PNG screenshots</text>
+  <rect x="520" y="284" width="382" height="80" rx="9" fill="#0d1522" stroke="#26354d"/>
+  <text x="538" y="312" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">sub_jpn_2 · SRT / TTML / SAMI / LRC</text>
+  <text x="538" y="334" font-family="Consolas, monospace" font-size="11" fill="#cbd5e1">UTF-8 / Windows-874 auto encoding detect</text>
+  <text x="538" y="352" font-family="Consolas, monospace" font-size="10.5" fill="#94a3b8">Drag-and-drop sidecar subtitles in player</text>
+  <rect x="520" y="384" width="382" height="94" rx="9" fill="#1d180c" stroke="#f59e0b" stroke-opacity="0.5"/>
+  <text x="538" y="416" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#fcd34d">Live Preview Subtitle Controls</text>
+  <text x="538" y="442" font-family="Consolas, monospace" font-size="11" fill="#fde68a">G/H Sync (±0.1s) · Scale · Color · Dual Sub</text>
+  <text x="538" y="462" font-family="Consolas, monospace" font-size="11" fill="#fde68a">Auto controls lift without breaking \frz</text>
+</svg>

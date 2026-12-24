@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" rx="16" fill="#0a0e16"/>
+  <rect x="1" y="1" width="958" height="538" rx="15" stroke="#1f2d42" stroke-width="2"/>
+  <text x="40" y="54" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Stealth v2 · Private Vault Bucket · Key Gateway v3 (ECDH P-256)</text>
+  <rect x="40" y="96" width="240" height="170" rx="12" fill="#111827" stroke="#06b6d4"/>
+  <text x="160" y="132" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#67e8f9">Public R2 / S3 CDN</text>
+  <text x="160" y="166" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#cbd5e1">manifest.bin (BNKM2)</text>
+  <text x="160" y="192" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#cbd5e1">index.bin · hdr.bin</text>
+  <text x="160" y="218" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#cbd5e1">chk_*.bin · poster.webp</text>
+  <text x="160" y="248" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#64748b">Zero raw .m3u8 / .m4s / keys</text>
+  <rect x="360" y="96" width="240" height="170" rx="12" fill="#1c150c" stroke="#f59e0b"/>
+  <text x="480" y="132" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#fcd34d">Private Vault Bucket</text>
+  <text x="480" y="166" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#fde68a">vault.bin (64B BNKV2)</text>
+  <text x="480" y="192" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#fde68a">key.bin (48B BNKK1)</text>
+  <text x="480" y="218" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#fde68a">enc.key (isolated)</text>
+  <text x="480" y="248" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#d97706">R2 Binding / SigV4 only</text>
+  <rect x="680" y="96" width="240" height="170" rx="12" fill="#0d1e19" stroke="#10b981"/>
+  <text x="800" y="132" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#6ee7b7">Key Gateway v3</text>
+  <text x="800" y="166" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#a7f3d0">POST /api/session</text>
+  <text x="800" y="192" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#a7f3d0">ECDH P-256 + AES-GCM</text>
+  <text x="800" y="218" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#a7f3d0">BNKW3\x01 Key Wrap</text>
+  <text x="800" y="248" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#6ee7b7">Cloudflare Worker / Bun</text>
+  <rect x="40" y="306" width="880" height="190" rx="12" fill="#0e1420" stroke="#26354d"/>
+  <text x="68" y="344" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">5-Layer Client Hardening (bunkai-player v1.2.0)</text>
+  <text x="68" y="378" font-family="Consolas, monospace" font-size="12.5" fill="#93c5fd">1. Closed Shadow DOM + WeakMap Secret Vault (zero DOM attributes left behind)</text>
+  <text x="68" y="406" font-family="Consolas, monospace" font-size="12.5" fill="#67e8f9">2. Non-extractable ephemeral ECDH P-256 handshake + auto 90s token refresh</text>
+  <text x="68" y="434" font-family="Consolas, monospace" font-size="12.5" fill="#6ee7b7">3. MediaSource / SourceBuffer hook guard + captureStream() disabled</text>
+  <text x="68" y="462" font-family="Consolas, monospace" font-size="12.5" fill="#fcd34d">4. Write-once Forensic Watermark (composited into PNG screenshots too)</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" rx="16" fill="#0a0e16"/>
+  <rect x="1" y="1" width="958" height="538" rx="15" stroke="#1f2d42" stroke-width="2"/>
+  <text x="44" y="58" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">About &amp; License · 1-Click SHA-256 Verified Silent Auto-Installer</text>
+  <rect x="44" y="88" width="872" height="176" rx="12" fill="#111827" stroke="#10b981" stroke-opacity="0.55"/>
+  <text x="72" y="126" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#6ee7b7">Update Available · BunkaiHLS v1.3.0</text>
+  <text x="72" y="156" font-family="Consolas, monospace" font-size="12" fill="#94a3b8">Source: https://github.com/yutthaphon/BunkaiHLS/releases/latest</text>
+  <rect x="72" y="176" width="816" height="12" rx="6" fill="#1e293b"/>
+  <rect x="72" y="176" width="760" height="12" rx="6" fill="#10b981"/>
+  <text x="72" y="216" font-family="Consolas, monospace" font-size="12" fill="#a7f3d0">✓ SHA-256 Verified  ·  PE Header (MZ) OK  ·  Running silent /S upgrade &amp; relaunch</text>
+  <rect x="640" y="110" width="248" height="34" rx="8" fill="#059669"/>
+  <text x="764" y="132" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Install &amp; Restart (SHA-256 /S)</text>
+  <rect x="44" y="290" width="420" height="210" rx="12" fill="#111827" stroke="#26354d"/>
+  <text x="72" y="328" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">Safety Guards</text>
+  <text x="72" y="362" font-family="Consolas, monospace" font-size="12" fill="#93c5fd">• Blocks update if FFmpeg active</text>
+  <text x="72" y="392" font-family="Consolas, monospace" font-size="12" fill="#93c5fd">• Blocks update if S3/R2 uploading</text>
+  <text x="72" y="422" font-family="Consolas, monospace" font-size="12" fill="#93c5fd">• HTTPS GitHub allowlist only</text>
+  <text x="72" y="452" font-family="Consolas, monospace" font-size="12" fill="#93c5fd">• Deletes temp setup after /S</text>
+  <rect x="496" y="290" width="420" height="210" rx="12" fill="#111827" stroke="#26354d"/>
+  <text x="524" y="328" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">MIT Open-Source Studio</text>
+  <text x="524" y="362" font-family="Consolas, monospace" font-size="12" fill="#cbd5e1">Rust 2024 · Tauri v2 · React 19</text>
+  <text x="524" y="392" font-family="Consolas, monospace" font-size="12" fill="#cbd5e1">Embedded custom-protocol WebView2</text>
+  <text x="524" y="422" font-family="Consolas, monospace" font-size="12" fill="#cbd5e1">Zero admin rights · Per-user install</text>
+  <text x="524" y="452" font-family="Consolas, monospace" font-size="12" fill="#6ee7b7">Verbatim MIT License &amp; Credits</text>
+</svg>

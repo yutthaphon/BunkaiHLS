@@ -1,0 +1,3 @@
+[submodule "bunkai-player"]
+	path = bunkai-player
+	url = https://github.com/yutthaphon/bunkai-player.git

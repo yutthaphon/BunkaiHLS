@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" rx="16" fill="#0a0e16"/>
+  <rect x="1" y="1" width="958" height="538" rx="15" stroke="#1f2d42" stroke-width="2"/>
+  <rect x="0" y="0" width="180" height="540" rx="16" fill="#0c111b"/>
+  <rect x="24" y="28" width="132" height="28" rx="8" fill="#142133" stroke="#06b6d4" stroke-opacity="0.5"/>
+  <text x="90" y="47" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#e2e8f0">Bunkai<tspan fill="#22d3ee">HLS</tspan> v1.3</text>
+  <rect x="20" y="76" width="140" height="32" rx="7" fill="#17253a" stroke="#3b82f6" stroke-opacity="0.5"/>
+  <text x="42" y="96" font-family="Segoe UI, sans-serif" font-size="12" fill="#93c5fd">Transcode</text>
+  <text x="42" y="136" font-family="Segoe UI, sans-serif" font-size="12" fill="#64748b">Batch Queue</text>
+  <text x="42" y="172" font-family="Segoe UI, sans-serif" font-size="12" fill="#64748b">Audio &amp; Subs</text>
+  <text x="42" y="208" font-family="Segoe UI, sans-serif" font-size="12" fill="#64748b">Live Preview</text>
+  <text x="42" y="244" font-family="Segoe UI, sans-serif" font-size="12" fill="#64748b">S3 / R2 Upload</text>
+  <text x="42" y="280" font-family="Segoe UI, sans-serif" font-size="12" fill="#64748b">About &amp; Update</text>
+  <rect x="20" y="458" width="140" height="58" rx="10" fill="#0d1b24" stroke="#10b981" stroke-opacity="0.45"/>
+  <text x="34" y="481" font-family="Consolas, monospace" font-size="11" fill="#6ee7b7">NVENC ACTIVE</text>
+  <rect x="34" y="492" width="112" height="8" rx="4" fill="#1e293b"/>
+  <rect x="34" y="492" width="76" height="8" rx="4" fill="#10b981"/>
+  <rect x="210" y="28" width="720" height="106" rx="12" fill="#111827" stroke="#26354d"/>
+  <text x="234" y="60" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Source MKV · 3840×2160 HEVC 10-bit · 23.976 fps</text>
+  <text x="234" y="88" font-family="Consolas, monospace" font-size="12" fill="#94a3b8">Audio: 26 tracks (DTS/TrueHD/AAC) · Subs: 27 tracks (ASS/VTT/PGS) · Chapters: 5</text>
+  <rect x="234" y="102" width="118" height="20" rx="6" fill="#0d2a22"/><text x="293" y="116" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#6ee7b7">AV1 10-bit</text>
+  <rect x="360" y="102" width="128" height="20" rx="6" fill="#122138"/><text x="424" y="116" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#93c5fd">GOP Aligned</text>
+  <rect x="496" y="102" width="116" height="20" rx="6" fill="#291f0d"/><text x="554" y="116" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#fcd34d">HDR → SDR</text>
+  <rect x="210" y="156" width="720" height="220" rx="12" fill="#111827" stroke="#26354d"/>
+  <text x="234" y="188" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#f1f5f9">Encoder ABR Ladder · AV1 (Balanced)</text>
+  <rect x="234" y="208" width="156" height="140" rx="10" fill="#0e1726" stroke="#06b6d4"/><text x="312" y="238" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#67e8f9">2160p</text><text x="312" y="264" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#cbd5e1">7500 kbps</text><rect x="254" y="294" width="116" height="8" rx="4" fill="#1e293b"/><rect x="254" y="294" width="110" height="8" rx="4" fill="#06b6d4"/>
+  <rect x="406" y="208" width="156" height="140" rx="10" fill="#0e1726" stroke="#3b82f6"/><text x="484" y="238" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#93c5fd">1080p</text><text x="484" y="264" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#cbd5e1">2700 kbps</text><rect x="426" y="294" width="116" height="8" rx="4" fill="#1e293b"/><rect x="426" y="294" width="76" height="8" rx="4" fill="#3b82f6"/>
+  <rect x="578" y="208" width="156" height="140" rx="10" fill="#0e1726" stroke="#10b981"/><text x="656" y="238" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#6ee7b7">720p</text><text x="656" y="264" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#cbd5e1">1500 kbps</text><rect x="598" y="294" width="116" height="8" rx="4" fill="#1e293b"/><rect x="598" y="294" width="52" height="8" rx="4" fill="#10b981"/>
+  <rect x="750" y="208" width="156" height="140" rx="10" fill="#0e1726" stroke="#64748b"/><text x="828" y="238" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="700" fill="#cbd5e1">480p</text><text x="828" y="264" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#cbd5e1">750 kbps</text><rect x="770" y="294" width="116" height="8" rx="4" fill="#1e293b"/><rect x="770" y="294" width="32" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="210" y="400" width="720" height="114" rx="12" fill="#0c1320" stroke="#23324a"/>
+  <text x="234" y="432" font-family="Consolas, monospace" font-size="12" fill="#67e8f9">ffmpeg -hwaccel cuda → av1_nvenc (p5) · Aligned 4s fMP4 · CPU Fallback Ready</text>
+  <rect x="234" y="452" width="672" height="14" rx="7" fill="#1e293b"/>
+  <rect x="234" y="452" width="484" height="14" rx="7" fill="#06b6d4"/>
+  <text x="234" y="492" font-family="Consolas, monospace" font-size="12" fill="#94a3b8">72.0%  ·  142.4 fps  ·  5.94×  ·  ETA 01:12  ·  VRAM 3.1 / 6.0 GB</text>
+</svg>

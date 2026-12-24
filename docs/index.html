@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BunkaiHLS — NVENC Demuxed fMP4 HLS &amp; Multi-Track Streaming Studio for Windows 11</title>
+    <meta name="description" content="Open-source (MIT) Windows 11 desktop studio that transforms MKV files into S3/R2-ready Demuxed fMP4 HLS v7 with AV1/HEVC/H.264 ABR, ASS/PGS subtitles, Stealth v2 Anti-IDM, ECDH Key Gateway v3, Custom Cast Receiver & bunkai-player v1.2.0." />
+    <meta property="og:title" content="BunkaiHLS — NVENC Demuxed fMP4 HLS & Multi-Track Streaming Studio" />
+    <meta property="og:description" content="AV1/HEVC/H.264 NVENC ABR, Multi-Audio & ASS/PGS Subtitles, Stealth v2 + Private Vault Bucket, Custom Cast Receiver Web App & 1-Click SHA-256 Silent Updater." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yutthaphon.github.io/BunkaiHLS/" />
+    <meta property="og:image" content="https://yutthaphon.github.io/BunkaiHLS/images/hero-banner.svg" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="nav-wrap">
+      <header class="nav-pill">
+        <a class="brand" href="#top">
+          <img src="favicon.svg" alt="" />
+          <span>Bunkai<span class="brand-accent">HLS</span></span>
+          <span class="version-pill brand-ver">v1.3.0</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#showcase" data-en="Studio Tour" data-th="ตัวอย่างระบบ">Studio Tour</a>
+          <a href="#features" data-en="Capabilities" data-th="ความสามารถ">Capabilities</a>
+          <a href="#compare" data-en="Comparison" data-th="เปรียบเทียบ">Comparison</a>
+          <a href="#architecture" data-en="Architecture" data-th="สถาปัตยกรรม">Architecture</a>
+          <a href="#download" data-en="Download" data-th="ดาวน์โหลด">Download</a>
+        </nav>
+        <div class="nav-actions">
+          <button id="lang-toggle-btn" type="button" class="btn lang-toggle" aria-label="Switch Language">🌐 English (EN)</button>
+          <a class="btn btn-sm nav-github" href="https://github.com/yutthaphon/BunkaiHLS" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn btn-primary btn-sm" href="https://github.com/yutthaphon/BunkaiHLS/releases/download/v1.3.0/BunkaiHLS_1.3.0_x64-setup.exe" data-en="⬇ Setup v1.3.0" data-th="⬇ ติดตั้ง v1.3.0">⬇ Setup v1.3.0</a>
+        </div>
+      </header>
+    </div>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="hero-tags">
+              <span class="tag tag-cyan">Windows 11 x64</span>
+              <span class="tag tag-emerald">MIT Open Source</span>
+              <span class="tag tag-blue">Rust 2024 · Tauri v2 · React 19</span>
+            </div>
+            <h1 class="hero-title">
+              <span data-en="Demuxed fMP4 HLS &amp; multi-track streaming for" data-th="สตูดิโอแปลง MKV เป็น Demuxed fMP4 HLS พร้อมสตรีมขึ้น">Demuxed fMP4 HLS &amp; multi-track streaming for</span>
+              <span class="accent" data-en="S3 &amp; Cloudflare R2." data-th="S3 / Cloudflare R2">S3 &amp; Cloudflare R2.</span>
+            </h1>
+            <p class="hero-lead" data-en="Transform MKV libraries into ABR-aligned AV1 / HEVC / H.264 fMP4 HLS with multi-audio, ASS \t(...) animations, Dual PGS bitmaps, Stealth v2 Private Vault Bucket, ECDH Key Gateway v3, Custom Cast Receiver &amp; 1-click SHA-256 silent auto-updates — no Docker required." data-th="แปลงไฟล์ MKV เป็น Demuxed fMP4 HLS v7 รองรับ AV1 / HEVC / H.264 ABR, เสียงหลายภาษา, ซับ ASS \t(...) &amp; Dual PGS, Stealth v2 แยก Private Vault Bucket, Key Gateway v3 (ECDH), Custom Cast Receiver และอัปเดตเงียบ /S ที่ตรวจ SHA-256 ในตัว ไม่ต้องใช้ Docker">
+              Transform MKV libraries into ABR-aligned AV1 / HEVC / H.264 fMP4 HLS with multi-audio, ASS \t(...) animations, Dual PGS bitmaps, Stealth v2 Private Vault Bucket, ECDH Key Gateway v3, Custom Cast Receiver &amp; 1-click SHA-256 silent auto-updates — no Docker required.
+            </p>
+            <div class="hero-ctas">
+              <a class="btn btn-primary" href="https://github.com/yutthaphon/BunkaiHLS/releases/download/v1.3.0/BunkaiHLS_1.3.0_x64-setup.exe" data-en="⬇ Download Setup v1.3.0 (3.19 MB)" data-th="⬇ ดาวน์โหลดตัวติดตั้ง v1.3.0 (3.19 MB)">⬇ Download Setup v1.3.0 (3.19 MB)</a>
+              <a class="btn btn-blue" href="https://github.com/yutthaphon/BunkaiHLS" target="_blank" rel="noopener noreferrer" data-en="Source Code ↗" data-th="ดูซอร์สโค้ด ↗">Source Code ↗</a>
+              <a class="btn" href="https://github.com/yutthaphon/BunkaiHLS/releases/latest" target="_blank" rel="noopener noreferrer" data-en="Release Notes" data-th="รายละเอียดเวอร์ชัน">Release Notes</a>
+            </div>
+            <div class="hero-meta">
+              <span data-en="✓ Per-User Install (No Admin)" data-th="✓ ติดตั้งไม่ต้องขอสิทธิ์ Admin">✓ Per-User Install (No Admin)</span>
+              <span data-en="✓ SHA-256 Silent /S Updater" data-th="✓ อัปเดต /S ตรวจ SHA-256">✓ SHA-256 Silent /S Updater</span>
+              <span data-en="✓ Custom Cast Receiver Included" data-th="✓ รวม Custom Cast Receiver">✓ Custom Cast Receiver Included</span>
+            </div>
+          </div>
+          <figure class="studio-figure">
+            <img src="images/hero-banner.svg" alt="BunkaiHLS v1.3.0 Architecture Banner" width="1200" height="260" />
+            <figcaption>
+              <span data-en="BunkaiHLS v1.3.0 + bunkai-player v1.2.0" data-th="BunkaiHLS v1.3.0 + bunkai-player v1.2.0">BunkaiHLS v1.3.0 + bunkai-player v1.2.0</span>
+              <span>NVENC / CUDA · Stealth v2 · Cast CAF v3</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="metrics-strip" aria-label="Measured Build Specifications">
+        <div class="container metrics-grid">
+          <div class="metric-cell"><span class="metric-val">3.19 MB</span><span class="metric-label" data-en="Self-contained NSIS Setup (custom-protocol)" data-th="ขนาดตัวติดตั้ง NSIS แบบฝัง UI ในตัว">Self-contained NSIS Setup (custom-protocol)</span></div>
+          <div class="metric-cell"><span class="metric-val">40 / 40</span><span class="metric-label" data-en="Passing Rust + Player automated tests" data-th="ชุดทดสอบ Rust + Player ผ่านครบ">Passing Rust + Player automated tests</span></div>
+          <div class="metric-cell"><span class="metric-val">3 Codecs</span><span class="metric-label" data-en="AV1 / HEVC 10-bit / H.264 ABR ladders" data-th="โปรไฟล์ ABR แยก AV1 / HEVC / H.264">AV1 / HEVC 10-bit / H.264 ABR ladders</span></div>
+          <div class="metric-cell"><span class="metric-val">ECDH v3</span><span class="metric-label" data-en="P-256 key wrap + Private Vault Bucket" data-th="ห่อกุญแจ P-256 + แยก Private Vault">P-256 key wrap + Private Vault Bucket</span></div>
+          <div class="metric-cell"><span class="metric-val">64×</span><span class="metric-label" data-en="Concurrent S3 / Cloudflare R2 SigV4 uploader" data-th="ตัวอัปโหลด S3 / R2 SigV4 แบบขนาน">Concurrent S3 / Cloudflare R2 SigV4 uploader</span></div>
+        </div>
+      </section>
+
+      <section class="section" id="showcase">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker" data-en="Interactive Studio Tour" data-th="เจาะลึกทุกโมดูล">Interactive Studio Tour</div>
+              <h2 class="section-title" data-en="Explore all 6 core modules" data-th="สำรวจทั้ง 6 โมดูลของ BunkaiHLS v1.3.0">Explore all 6 core modules</h2>
+            </div>
+            <p class="section-desc" data-en="Switch tabs below to inspect every stage from NVENC transcoding and ASS/Dual PGS subtitles to parallel R2 upload, Stealth v2 ECDH security, Cast Receiver, and SHA-256 auto-updates." data-th="เลือกแท็บด้านล่างเพื่อดูการทำงานครบทุกขั้นตอนตั้งแต่การแปลง NVENC ซับ ASS/Dual PGS อัปโหลดขนาน R2 Stealth v2 Cast Receiver และอัปเดตอัตโนมัติ">Switch tabs below to inspect every stage from NVENC transcoding and ASS/Dual PGS subtitles to parallel R2 upload, Stealth v2 ECDH security, Cast Receiver, and SHA-256 auto-updates.</p>
+          </div>
+          <div class="rack-tabs" role="tablist" aria-label="BunkaiHLS Modules">
+            <button type="button" class="rack-tab" role="tab" aria-selected="true" data-tab="transcode" data-en="⚡ NVENC Transcode" data-th="⚡ แปลง NVENC">⚡ NVENC Transcode</button>
+            <button type="button" class="rack-tab" role="tab" aria-selected="false" data-tab="subs" data-en="💬 Audio, ASS &amp; Dual PGS" data-th="💬 เสียง, ASS &amp; Dual PGS">💬 Audio, ASS &amp; Dual PGS</button>
+            <button type="button" class="rack-tab" role="tab" aria-selected="false" data-tab="batch" data-en="📦 Parallel Batch &amp; Upload" data-th="📦 Batch &amp; อัปโหลดขนาน">📦 Parallel Batch &amp; Upload</button>
+            <button type="button" class="rack-tab" role="tab" aria-selected="false" data-tab="stealth" data-en="🛡 Stealth v2 &amp; ECDH" data-th="🛡 Stealth v2 &amp; ECDH">🛡 Stealth v2 &amp; ECDH</button>
+            <button type="button" class="rack-tab" role="tab" aria-selected="false" data-tab="player" data-en="🎬 Player &amp; Cast Receiver" data-th="🎬 Player &amp; Cast Receiver">🎬 Player &amp; Cast Receiver</button>
+            <button type="button" class="rack-tab" role="tab" aria-selected="false" data-tab="updater" data-en="⬆ SHA-256 Auto-Update" data-th="⬆ อัปเดตตรวจ SHA-256">⬆ SHA-256 Auto-Update</button>
+          </div>
+          <div class="studio-diptych">
+            <figure class="studio-figure"><img id="rack-image" src="images/module-transcode.svg" alt="BunkaiHLS module preview" width="960" height="540" /></figure>
+            <aside class="studio-notes">
+              <h3 id="rack-title"></h3>
+              <p id="rack-desc"></p>
+              <ul id="rack-bullets" class="spec-list"></ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker" data-en="Engineering Stack" data-th="ความสามารถหลัก">Engineering Stack</div>
+              <h2 class="section-title" data-en="Built end-to-end for serious VOD publishing" data-th="ออกแบบครบวงจรตั้งแต่งานแปลงจนถึงหน้าจอผู้ชม">Built end-to-end for serious VOD publishing</h2>
+            </div>
+            <p class="section-desc" data-en="Desktop packaging studio plus standalone embeddable Web Component and Custom Google Cast Receiver — zero accounts, zero paywalls, MIT licensed." data-th="ครบทั้งสตูดิโอแปลงไฟล์ ตัวเล่น Web Component แยกอิสระ และ Custom Google Cast Receiver ฟรี 100% ภายใต้สัญญาอนุญาต MIT">Desktop packaging studio plus standalone embeddable Web Component and Custom Google Cast Receiver — zero accounts, zero paywalls, MIT licensed.</p>
+          </div>
+          <div class="pillars-grid">
+            <article class="pillar-card span-2"><span class="pillar-num">01 · ABR ENCODING &amp; FALLBACK</span><h3 data-en="AV1, HEVC 10-bit &amp; H.264 Tuned ABR Ladders" data-th="โปรไฟล์ ABR แยกเฉพาะ AV1, HEVC 10-bit และ H.264">AV1, HEVC 10-bit &amp; H.264 Tuned ABR Ladders</h3><p data-en="Keyframe-aligned fMP4 HLS v7 encoding using NVIDIA NVENC/CUDA with live nvidia-smi telemetry and automatic CPU fallback (libx264 / libx265 / libsvtav1)." data-th="เข้ารหัส fMP4 HLS v7 แบบล็อกคีย์เฟรมด้วย NVENC/CUDA พร้อมดู VRAM สดและสลับถอยกลับ CPU อัตโนมัติ">Keyframe-aligned fMP4 HLS v7 encoding using NVIDIA NVENC/CUDA with live nvidia-smi telemetry and automatic CPU fallback (libx264 / libx265 / libsvtav1).</p><div class="pillar-chips"><span class="chip">av1_nvenc</span><span class="chip">hevc_nvenc</span><span class="chip">HDR → SDR</span><span class="chip">GOP Aligned</span></div></article>
+            <article class="pillar-card"><span class="pillar-num">02 · ASS &amp; DUAL PGS</span><h3 data-en="ASS \t(...) Animations &amp; Dual PGS" data-th="ซับ ASS \t(...) และซับภาพ Dual PGS">ASS \t(...) Animations &amp; Dual PGS</h3><p data-en="Balanced-parenthesis \t(t1,t2,accel,\tags) interpolation, collision stacking without moving \pos signs, embedded fonts, and dual bitmap PGS overlay." data-th="แอนิเมชัน \t(...) แบบจับคู่วงเล็บ, Collision Stacking ไม่ทับกัน, ดึงฟอนต์แนบ และซ้อนซับภาพ PGS สองภาษา">Balanced-parenthesis \t(t1,t2,accel,\tags) interpolation, collision stacking without moving \pos signs, embedded fonts, and dual bitmap PGS overlay.</p><div class="pillar-chips"><span class="chip">\t() Keyframes</span><span class="chip">Collision Stack</span><span class="chip">Dual PGS</span></div></article>
+            <article class="pillar-card"><span class="pillar-num">03 · AMBIENT &amp; THEATER</span><h3 data-en="Built-In Ambient Glow &amp; Theater Mode" data-th="แสง Ambient Canvas และ Theater Mode ในตัว">Built-In Ambient Glow &amp; Theater Mode</h3><p data-en="EMA-smoothed 32×18 canvas glow and standalone full-width Theater Mode built right into <bunkai-player> with event-only opt-out for custom sites." data-th="แสงเรือง Ambient Canvas และปุ่มขยายเต็มความกว้างในตัว <bunkai-player> พร้อมโหมด event-only ไม่ชนกับเว็บหลัก">EMA-smoothed 32×18 canvas glow and standalone full-width Theater Mode built right into &lt;bunkai-player&gt; with event-only opt-out for custom sites.</p><div class="pillar-chips"><span class="chip">Ambient Canvas</span><span class="chip">Theater (T)</span><span class="chip">event-only</span></div></article>
+            <article class="pillar-card span-2"><span class="pillar-num">04 · TV CASTING &amp; STEALTH V2</span><h3 data-en="Chromecast Custom Cast Receiver Web App &amp; Apple AirPlay" data-th="Custom Cast Receiver Web App รองรับ Stealth v2 บนทีวี &amp; AirPlay">Chromecast Custom Cast Receiver Web App &amp; Apple AirPlay</h3><p data-en="Host cast-receiver.html + cast-receiver.js to cast Stealth v2 ECDH-protected streams, multi-audio, ASS/Dual PGS subtitles, and 4-corner logos straight to Chromecast TVs — plus native Apple AirPlay picker on Safari/iOS." data-th="โฮสต์ cast-receiver.html + cast-receiver.js เพื่อแคสต์สตรีม Stealth v2 ECDH พร้อมเสียงหลายภาษา ซับ ASS/Dual PGS และโลโก้ขึ้นทีวี Chromecast ได้ตรง ๆ และรองรับ Apple AirPlay บน Safari/iOS">Host cast-receiver.html + cast-receiver.js to cast Stealth v2 ECDH-protected streams, multi-audio, ASS/Dual PGS subtitles, and 4-corner logos straight to Chromecast TVs — plus native Apple AirPlay picker on Safari/iOS.</p><div class="pillar-chips"><span class="chip">CAF Receiver v3</span><span class="chip">ECDH on TV</span><span class="chip">AirPlay</span><span class="chip">urn:x-cast</span></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="compare">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker" data-en="Comparison" data-th="เปรียบเทียบความสามารถ">Comparison</div>
+              <h2 class="section-title" data-en="BunkaiHLS vs common packaging workflows" data-th="เปรียบเทียบ BunkaiHLS กับเครื่องมือแปลงสตรีมทั่วไป">BunkaiHLS vs common packaging workflows</h2>
+            </div>
+            <p class="section-desc" data-en="Combines GUI batch transcoding, subtitle styling, Vault/ECDH protection, Cast Receiver, S3/R2 publishing, and live preview in one compact Windows installer." data-th="รวมงานแปลง คิวอัปโหลด จัดซับ ป้องกันการดูด Cast Receiver และ Live Preview ไว้ในตัวติดตั้งเดียว">Combines GUI batch transcoding, subtitle styling, Vault/ECDH protection, Cast Receiver, S3/R2 publishing, and live preview in one compact Windows installer.</p>
+          </div>
+          <div class="table-wrap">
+            <table class="cmp-table">
+              <thead><tr><th data-en="Feature" data-th="ความสามารถ">Feature</th><th class="col-main">BunkaiHLS v1.3.0</th><th>FFmpeg CLI</th><th>HandBrake</th><th>Shaka Packager</th><th>MKVToolNix</th></tr></thead>
+              <tbody>
+                <tr><td data-en="Demuxed fMP4 HLS v7 + metadata.json" data-th="Demuxed fMP4 HLS v7 + metadata.json">Demuxed fMP4 HLS v7 + metadata.json</td><td class="col-main">✅</td><td>⚠️</td><td>❌</td><td>✅</td><td>❌</td></tr>
+                <tr><td data-en="NVENC / CUDA + Auto CPU Fallback" data-th="NVENC / CUDA + สลับ CPU อัตโนมัติ">NVENC / CUDA + Auto CPU Fallback</td><td class="col-main">✅</td><td>⚠️</td><td>✅</td><td>❌</td><td>❌</td></tr>
+                <tr><td data-en="ASS \t() + Collision Stacking + Dual PGS" data-th="ซับ ASS \t() + Collision Stacking + Dual PGS">ASS \t() + Collision Stacking + Dual PGS</td><td class="col-main">✅</td><td>❌</td><td>❌</td><td>❌</td><td>⚠️</td></tr>
+                <tr><td data-en="Stealth v2 + Private Vault + ECDH Gateway v3" data-th="Stealth v2 + Private Vault + ECDH Gateway v3">Stealth v2 + Private Vault + ECDH Gateway v3</td><td class="col-main">✅</td><td>❌</td><td>❌</td><td>⚠️</td><td>❌</td></tr>
+                <tr><td data-en="Custom Cast Receiver (Stealth v2 TV Cast)" data-th="Custom Cast Receiver (Stealth v2 บนทีวี)">Custom Cast Receiver (Stealth v2 TV Cast)</td><td class="col-main">✅</td><td>❌</td><td>❌</td><td>❌</td><td>❌</td></tr>
+                <tr><td data-en="Parallel Batch + 64× S3/R2 Upload + Cleanup" data-th="Batch + อัปโหลด S3/R2 ขนาน + ลบไฟล์อัตโนมัติ">Parallel Batch + 64× S3/R2 Upload + Cleanup</td><td class="col-main">✅</td><td>❌</td><td>❌</td><td>❌</td><td>❌</td></tr>
+                <tr><td data-en="In-App SHA-256 Silent /S Updater" data-th="อัปเดตในตัวตรวจ SHA-256 แบบเงียบ /S">In-App SHA-256 Silent /S Updater</td><td class="col-main">✅</td><td>❌</td><td>✅</td><td>❌</td><td>✅</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-legend" data-en="Legend: ✅ Built-in  ·  ⚠️ Manual scripting / partial  ·  ❌ Not available" data-th="คำอธิบาย: ✅ มีในตัว  ·  ⚠️ ต้องเขียนสคริปต์เอง/รองรับบางส่วน  ·  ❌ ไม่มี">Legend: ✅ Built-in &nbsp;·&nbsp; ⚠️ Manual scripting / partial &nbsp;·&nbsp; ❌ Not available</p>
+        </div>
+      </section>
+
+      <section class="section" id="architecture">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker" data-en="Architecture" data-th="สถาปัตยกรรมระบบ">Architecture</div>
+              <h2 class="section-title" data-en="Clean separation from encode to TV playback" data-th="แยกชั้นชัดเจนตั้งแต่งาน Encode จนถึงการเล่นบนทีวี">Clean separation from encode to TV playback</h2>
+            </div>
+            <p class="section-desc" data-en="Public CDN chunks contain zero keys, while authorized browsers and Chromecast TVs perform their own ephemeral ECDH P-256 session handshake." data-th="ไฟล์บน Public CDN ไม่มีคีย์ลับ ส่วนเบราว์เซอร์และทีวี Chromecast ที่ได้รับอนุญาตจะเจรจา ECDH P-256 รับกุญแจเองแบบไม่ฝังใน DOM">Public CDN chunks contain zero keys, while authorized browsers and Chromecast TVs perform their own ephemeral ECDH P-256 session handshake.</p>
+          </div>
+          <div class="arch-grid">
+            <div class="arch-diagram">
+              <svg viewBox="0 0 640 310" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BunkaiHLS End-to-End Architecture">
+                <rect x="20" y="16" width="275" height="72" rx="10" fill="#151e2d" stroke="#06b6d4" stroke-width="1.5"/>
+                <text x="157" y="46" text-anchor="middle" fill="#67e8f9" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">BunkaiHLS Studio v1.3.0</text>
+                <text x="157" y="68" text-anchor="middle" fill="#94a3b8" font-family="IBM Plex Sans Thai, sans-serif" font-size="11">NVENC AV1/HEVC/H.264 · Batch · SigV4</text>
+                <rect x="345" y="16" width="275" height="72" rx="10" fill="#151e2d" stroke="#10b981" stroke-width="1.5"/>
+                <text x="482" y="46" text-anchor="middle" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">GitHub Releases Updater</text>
+                <text x="482" y="68" text-anchor="middle" fill="#94a3b8" font-family="IBM Plex Sans Thai, sans-serif" font-size="11">PE Check · SHA-256 · Silent /S Relaunch</text>
+                <line x1="110" y1="88" x2="110" y2="128" stroke="#06b6d4" stroke-width="1.8"/>
+                <line x1="230" y1="88" x2="320" y2="128" stroke="#f59e0b" stroke-width="1.8"/>
+                <rect x="20" y="128" width="190" height="68" rx="9" fill="#0f1520" stroke="#3b82f6"/>
+                <text x="115" y="156" text-anchor="middle" fill="#93c5fd" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">Public CDN Bucket</text>
+                <text x="115" y="177" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="10">manifest.bin · chk_*.bin</text>
+                <rect x="225" y="128" width="190" height="68" rx="9" fill="#1b150c" stroke="#f59e0b"/>
+                <text x="320" y="156" text-anchor="middle" fill="#fcd34d" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">Private Vault Bucket</text>
+                <text x="320" y="177" text-anchor="middle" fill="#fde68a" font-family="Consolas, monospace" font-size="10">vault.bin · key.bin</text>
+                <rect x="430" y="128" width="190" height="68" rx="9" fill="#0d1e19" stroke="#10b981"/>
+                <text x="525" y="156" text-anchor="middle" fill="#6ee7b7" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">Key Gateway v3</text>
+                <text x="525" y="177" text-anchor="middle" fill="#a7f3d0" font-family="Consolas, monospace" font-size="10">ECDH P-256 + BNKW3</text>
+                <line x1="415" y1="162" x2="430" y2="162" stroke="#f59e0b" stroke-width="1.8"/>
+                <line x1="115" y1="196" x2="210" y2="232" stroke="#3b82f6" stroke-width="1.8"/>
+                <line x1="525" y1="196" x2="430" y2="232" stroke="#10b981" stroke-width="1.8"/>
+                <rect x="60" y="232" width="245" height="62" rx="10" fill="#151e2d" stroke="#22d3ee" stroke-width="1.5"/>
+                <text x="182" y="259" text-anchor="middle" fill="#f8fafc" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">&lt;bunkai-player&gt; v1.2.0</text>
+                <text x="182" y="279" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="10">Ambient · Theater · ASS \t() · Dual PGS</text>
+                <rect x="335" y="232" width="245" height="62" rx="10" fill="#151e2d" stroke="#3b82f6" stroke-width="1.5"/>
+                <text x="457" y="259" text-anchor="middle" fill="#f8fafc" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">Custom Cast Receiver</text>
+                <text x="457" y="279" text-anchor="middle" fill="#94a3b8" font-family="Consolas, monospace" font-size="10">CAF v3 · Direct ECDH TV Playback</text>
+              </svg>
+            </div>
+            <div class="safety-stack">
+              <div class="safety-item"><strong data-en="1. Strict Vault Isolation" data-th="1. แยกเก็บคีย์ลับใน Private Vault">1. Strict Vault Isolation</strong><span data-en="key.bin, vault.bin, and enc.key are excluded from public CDN buckets and fetched only through Private R2 Binding or AWS SigV4." data-th="ไม่วาง key.bin/vault.bin/enc.key บน Public CDN ดึงได้เฉพาะผ่าน Private R2 Binding หรือ SigV4">key.bin, vault.bin, and enc.key are excluded from public CDN buckets and fetched only through Private R2 Binding or AWS SigV4.</span></div>
+              <div class="safety-item"><strong data-en="2. Hardened Silent Auto-Updater" data-th="2. ตัวอัปเดตอัตโนมัติพร้อมด่านตรวจ">2. Hardened Silent Auto-Updater</strong><span data-en="Restricts downloads to HTTPS GitHub Releases, validates PE signature and SHA-256 digest, and blocks updates during active FFmpeg/S3 jobs." data-th="จำกัดเฉพาะ HTTPS GitHub ตรวจหัวไฟล์ PE และ SHA-256 และบล็อกการปิดโปรแกรมระหว่างแปลง/อัปโหลด">Restricts downloads to HTTPS GitHub Releases, validates PE signature and SHA-256 digest, and blocks updates during active FFmpeg/S3 jobs.</span></div>
+              <div class="safety-item"><strong data-en="3. Self-Contained WebView2 Runtime" data-th="3. ฝัง UI แบบ custom-protocol">3. Self-Contained WebView2 Runtime</strong><span data-en="Compiled with custom-protocol and diet flags so BunkaiHLS.exe opens standalone without localhost servers or elevated privileges." data-th="คอมไพล์แบบ custom-protocol เปิดใช้งานได้ทันทีไม่ต้องมีเซิร์ฟเวอร์ localhost หรือสิทธิ์ Admin">Compiled with custom-protocol and diet flags so BunkaiHLS.exe opens standalone without localhost servers or elevated privileges.</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="download">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker" data-en="Release v1.3.0" data-th="ดาวน์โหลด v1.3.0">Release v1.3.0</div>
+              <h2 class="section-title" data-en="Install in seconds or build from source" data-th="ติดตั้งได้ทันทีหรือคอมไพล์เองจากซอร์สโค้ด">Install in seconds or build from source</h2>
+            </div>
+            <p class="section-desc" data-en="Place ffmpeg.exe and ffprobe.exe (NVENC build recommended) in PATH, beside BunkaiHLS.exe, or configure their paths in Settings." data-th="ติดตั้ง ffmpeg.exe และ ffprobe.exe (แนะนำรุ่นที่มี NVENC) ไว้ใน PATH ข้าง BunkaiHLS.exe หรือกำหนดตำแหน่งในหน้า Settings">Place ffmpeg.exe and ffprobe.exe (NVENC build recommended) in PATH, beside BunkaiHLS.exe, or configure their paths in Settings.</p>
+          </div>
+          <div class="install-grid">
+            <div class="download-card featured">
+              <div class="hero-tags"><span class="tag tag-cyan">Windows 11 x64</span><span class="tag">3.19 MB</span><span class="tag tag-emerald">SHA-256 Verified</span></div>
+              <h3 data-en="Windows Per-User NSIS Installer (Recommended)" data-th="ตัวติดตั้ง Windows แบบ Per-User (แนะนำ)">Windows Per-User NSIS Installer (Recommended)</h3>
+              <p data-en="Installs to %LOCALAPPDATA%\BunkaiHLS\ with no administrator prompt. Built-in GitHub Releases updater verifies SHA-256 before running silent /S upgrades." data-th="ติดตั้งลง %LOCALAPPDATA%\BunkaiHLS\ ไม่ต้องขอสิทธิ์ Administrator พร้อมระบบอัปเดตในตัวที่ตรวจ SHA-256 ก่อนรัน /S">Installs to %LOCALAPPDATA%\BunkaiHLS\ with no administrator prompt. Built-in GitHub Releases updater verifies SHA-256 before running silent /S upgrades.</p>
+              <div class="hero-ctas">
+                <a class="btn btn-primary" href="https://github.com/yutthaphon/BunkaiHLS/releases/download/v1.3.0/BunkaiHLS_1.3.0_x64-setup.exe">⬇ BunkaiHLS_1.3.0_x64-setup.exe</a>
+                <a class="btn" href="https://github.com/yutthaphon/BunkaiHLS/releases/download/v1.3.0/BunkaiHLS_1.3.0_x64-setup.exe.sha256">SHA-256 File</a>
+              </div>
+              <div class="sha-box">SHA-256: d2a52ed8360383bd6a0a6fb872343191cd069f2ffaf02fd9bc0311bcabda510c</div>
+              <div class="code-block">
+                <button type="button" class="btn btn-sm copy-btn" data-copy-target="cmd-install" data-en="Copy" data-th="คัดลอก">Copy</button>
+                <pre id="cmd-install"># Silent per-user install / upgrade
+.\BunkaiHLS_1.3.0_x64-setup.exe /S
+
+# Open Live Preview or Season S3 Upload directly
+"$env:LOCALAPPDATA\BunkaiHLS\BunkaiHLS.exe" --preview "D:\Videos\Episode01_hls"
+"$env:LOCALAPPDATA\BunkaiHLS\BunkaiHLS.exe" --upload-season "D:\Videos\Season1_hls"</pre>
+              </div>
+            </div>
+            <div class="download-card">
+              <div class="hero-tags"><span class="tag tag-blue">Rust + Bun</span><span class="tag tag-emerald">40 / 40 Tests</span></div>
+              <h3 data-en="Build from Source (100% Open Source)" data-th="คอมไพล์เองจากซอร์สโค้ด (โอเพนซอร์ส 100%)">Build from Source (100% Open Source)</h3>
+              <p data-en="Build the standalone bunkai-player v1.2.0 bundle, Custom Cast Receiver, React 19 UI, and Rust Tauri v2 installer cleanly from source." data-th="สร้างทั้งชุด bunkai-player v1.2.0, Custom Cast Receiver, หน้าเว็บ React 19 และตัวติดตั้ง Rust Tauri v2 จากซอร์สโค้ด">Build the standalone bunkai-player v1.2.0 bundle, Custom Cast Receiver, React 19 UI, and Rust Tauri v2 installer cleanly from source.</p>
+              <div class="code-block">
+                <button type="button" class="btn btn-sm copy-btn" data-copy-target="cmd-build" data-en="Copy" data-th="คัดลอก">Copy</button>
+                <pre id="cmd-build">git clone https://github.com/yutthaphon/BunkaiHLS.git
+cd BunkaiHLS
+cd bunkai-player &amp;&amp; bun install &amp;&amp; bun test &amp;&amp; bun run build &amp;&amp; cd ..
+cd ui &amp;&amp; bun install &amp;&amp; bun run build &amp;&amp; cd ..
+cargo test --release
+bun x @tauri-apps/cli@2.13.0 build --bundles nsis</pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-mast">
+          <div class="footer-brand-block">
+            <img src="favicon.svg" alt="" />
+            <div>
+              <div class="footer-brand-name">BunkaiHLS Studio</div>
+              <div class="footer-tagline" data-en="Open-source NVENC demuxed fMP4 HLS &amp; streaming studio for Windows 11." data-th="สตูดิโอแปลงไฟล์ MKV เป็น Demuxed fMP4 HLS และตัวเล่นโอเพนซอร์สสำหรับ Windows 11">Open-source NVENC demuxed fMP4 HLS &amp; streaming studio for Windows 11.</div>
+            </div>
+          </div>
+          <div class="footer-links">
+            <a href="https://github.com/yutthaphon/BunkaiHLS" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+            <a href="https://github.com/yutthaphon/BunkaiHLS/blob/main/README.md" target="_blank" rel="noopener noreferrer">README (EN)</a>
+            <a href="https://github.com/yutthaphon/BunkaiHLS/blob/main/README.th.md" target="_blank" rel="noopener noreferrer">README (TH)</a>
+            <a href="https://github.com/yutthaphon/BunkaiHLS/releases" target="_blank" rel="noopener noreferrer" data-en="Releases" data-th="เวอร์ชันทั้งหมด">Releases</a>
+            <a href="https://github.com/yutthaphon/BunkaiHLS/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a>
+          </div>
+        </div>
+        <div class="footer-colophon">
+          <span>BunkaiHLS v1.3.0 · bunkai-player v1.2.0 · MIT License</span>
+          <span data-en="Powered by Rust 2024 · Tauri v2 · React 19 · FFmpeg NVENC · hls.js · CAF v3" data-th="พัฒนาด้วย Rust 2024 · Tauri v2 · React 19 · FFmpeg NVENC · hls.js · CAF v3">Powered by Rust 2024 · Tauri v2 · React 19 · FFmpeg NVENC · hls.js · CAF v3</span>
+        </div>
+      </div>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>

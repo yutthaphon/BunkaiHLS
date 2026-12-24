@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a0c12"/>
+      <stop offset="55%" stop-color="#10141f"/>
+      <stop offset="100%" stop-color="#0b111c"/>
+    </linearGradient>
+    <linearGradient id="streamLine" x1="750" y1="0" x2="1170" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="16%" cy="28%" r="44%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="84%" cy="56%" r="44%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="studioGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e2638" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#studioGrid)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#glowBlue)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#glowCyan)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="15" stroke="#243047" stroke-width="1.5"/>
+
+  <!-- Demuxed ABR Stream Lanes Artwork (Right) -->
+  <g transform="translate(760, 44)" opacity="0.92">
+    <!-- Source MKV box -->
+    <rect x="0" y="54" width="76" height="64" rx="10" fill="#131926" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="38" y="83" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#93c5fd">.MKV</text>
+    <text x="38" y="101" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="9.5" fill="#64748b">Source</text>
+
+    <!-- Branch connectors -->
+    <path d="M 76 74 C 110 74, 108 24, 140 24" stroke="#38bdf8" stroke-width="1.6" fill="none" stroke-opacity="0.75"/>
+    <path d="M 76 82 C 110 82, 112 66, 140 66" stroke="#06b6d4" stroke-width="1.6" fill="none" stroke-opacity="0.75"/>
+    <path d="M 76 90 C 110 90, 112 108, 140 108" stroke="#10b981" stroke-width="1.6" fill="none" stroke-opacity="0.75"/>
+    <path d="M 76 98 C 110 98, 108 150, 140 150" stroke="#f59e0b" stroke-width="1.6" fill="none" stroke-opacity="0.75"/>
+
+    <!-- Video ABR Lane -->
+    <text x="148" y="14" font-family="Consolas, monospace" font-size="9.5" fill="#7dd3fc">VIDEO ABR · AV1 / HEVC / H.264</text>
+    <rect x="148" y="20" width="44" height="16" rx="4" fill="#1d3557" stroke="#3b82f6" stroke-opacity="0.8"/>
+    <rect x="198" y="20" width="44" height="16" rx="4" fill="#1d3557" stroke="#3b82f6" stroke-opacity="0.8"/>
+    <rect x="248" y="20" width="44" height="16" rx="4" fill="#164e63" stroke="#06b6d4" stroke-opacity="0.8"/>
+    <rect x="298" y="20" width="44" height="16" rx="4" fill="#164e63" stroke="#06b6d4" stroke-opacity="0.8"/>
+    <rect x="348" y="20" width="44" height="16" rx="4" fill="#134e4a" stroke="#10b981" stroke-opacity="0.8"/>
+    <text x="170" y="31" text-anchor="middle" font-family="Consolas, monospace" font-size="8.5" fill="#e0f2fe">2160p</text>
+    <text x="220" y="31" text-anchor="middle" font-family="Consolas, monospace" font-size="8.5" fill="#e0f2fe">1080p</text>
+    <text x="270" y="31" text-anchor="middle" font-family="Consolas, monospace" font-size="8.5" fill="#cffafe">720p</text>
+    <text x="320" y="31" text-anchor="middle" font-family="Consolas, monospace" font-size="8.5" fill="#cffafe">480p</text>
+    <text x="370" y="31" text-anchor="middle" font-family="Consolas, monospace" font-size="8.5" fill="#d1fae5">.m4s</text>
+
+    <!-- Audio Demuxed Lane -->
+    <text x="148" y="56" font-family="Consolas, monospace" font-size="9.5" fill="#67e8f9">DEMUXED AUDIO · AAC / LOUDNORM</text>
+    <rect x="148" y="62" width="60" height="16" rx="4" fill="#0f2f3c" stroke="#06b6d4" stroke-opacity="0.75"/>
+    <rect x="214" y="62" width="60" height="16" rx="4" fill="#0f2f3c" stroke="#06b6d4" stroke-opacity="0.75"/>
+    <rect x="280" y="62" width="60" height="16" rx="4" fill="#0f2f3c" stroke="#06b6d4" stroke-opacity="0.75"/>
+    <rect x="346" y="62" width="46" height="16" rx="4" fill="#0f2f3c" stroke="#06b6d4" stroke-opacity="0.6"/>
+    <text x="178" y="73" text-anchor="middle" font-family="Consolas, monospace" font-size="8.5" fill="#cffafe">a0 · TH</text>
+    <text x="244" y="73" text-anchor="middle" font-family="Consolas, monospace" font-size="8.5" fill="#cffafe">a1 · JP</text>
+    <text x="310" y="73" text-anchor="middle" font-family="Consolas, monospace" font-size="8.5" fill="#cffafe">a2 · EN</text>
+    <text x="369" y="73" text-anchor="middle" font-family="Consolas, monospace" font-size="8.5" fill="#a5f3fc">5.1</text>
+
+    <!-- Subtitles Lane -->
+    <text x="148" y="98" font-family="Consolas, monospace" font-size="9.5" fill="#6ee7b7">SUBTITLES · VTT / ASS / PGS + FONTS</text>
+    <rect x="148" y="104" width="76" height="16" rx="4" fill="#0d2a22" stroke="#10b981" stroke-opacity="0.75"/>
+    <rect x="230" y="104" width="76" height="16" rx="4" fill="#0d2a22" stroke="#10b981" stroke-opacity="0.75"/>
+    <rect x="312" y="104" width="80" height="16" rx="4" fill="#0d2a22" stroke="#10b981" stroke-opacity="0.75"/>
+    <text x="186" y="115" text-anchor="middle" font-family="Consolas, monospace" font-size="8.5" fill="#d1fae5">sub.vtt</text>
+    <text x="268" y="115" text-anchor="middle" font-family="Consolas, monospace" font-size="8.5" fill="#d1fae5">sub.ass</text>
+    <text x="352" y="115" text-anchor="middle" font-family="Consolas, monospace" font-size="8.5" fill="#d1fae5">pgs.json</text>
+
+    <!-- Delivery & Security Lane -->
+    <text x="148" y="140" font-family="Consolas, monospace" font-size="9.5" fill="#fcd34d">DELIVERY · STEALTH V2 / S3 / R2</text>
+    <rect x="148" y="146" width="118" height="16" rx="4" fill="#291f0d" stroke="#f59e0b" stroke-opacity="0.75"/>
+    <rect x="272" y="146" width="120" height="16" rx="4" fill="#172033" stroke="#60a5fa" stroke-opacity="0.75"/>
+    <text x="207" y="157" text-anchor="middle" font-family="Consolas, monospace" font-size="8.5" fill="#fef3c7">AES-128 + Vault</text>
+    <text x="332" y="157" text-anchor="middle" font-family="Consolas, monospace" font-size="8.5" fill="#dbeafe">S3 / R2 SigV4</text>
+
+    <!-- Top highlight accent line -->
+    <line x1="0" y1="176" x2="392" y2="176" stroke="url(#streamLine)" stroke-width="2" stroke-opacity="0.55" stroke-linecap="round"/>
+  </g>
+
+  <!-- Studio Emblem (Layered fMP4 slices) -->
+  <g transform="translate(52, 50)">
+    <rect width="78" height="78" rx="18" fill="#111622" stroke="#06b6d4" stroke-width="1.8"/>
+    <path d="M 39 18 L 60 29 L 39 40 L 18 29 Z" fill="#38bdf8" fill-opacity="0.28" stroke="#67e8f9" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M 18 40 L 39 51 L 60 40" stroke="#3b82f6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M 18 51 L 39 62 L 60 51" stroke="#06b6d4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+
+  <!-- Title & Version Pill -->
+  <text x="150" y="90" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="46" font-weight="800" fill="#f1f5f9" letter-spacing="-0.6">Bunkai<tspan fill="#22d3ee">HLS</tspan></text>
+  <g transform="translate(384, 61)">
+    <rect width="74" height="26" rx="13" fill="#231a0c" stroke="#f59e0b" stroke-width="1.3"/>
+    <text x="37" y="17.5" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#fcd34d">v1.3.0</text>
+  </g>
+
+  <!-- Subtitle -->
+  <text x="152" y="122" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="16" font-weight="500" fill="#94a3b8">
+    NVENC Demuxed fMP4 HLS &amp; Multi-Track Streaming Studio for Windows 11
+  </text>
+
+  <!-- 5 Feature Pills -->
+  <g transform="translate(52, 160)" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12" font-weight="600">
+    <rect x="0" y="0" width="136" height="30" rx="8" fill="#121d2e" stroke="#3b82f6" stroke-opacity="0.55"/>
+    <text x="68" y="19.5" text-anchor="middle" fill="#93c5fd">AV1 / HEVC / H.264</text>
+
+    <rect x="146" y="0" width="124" height="30" rx="8" fill="#0d2630" stroke="#06b6d4" stroke-opacity="0.55"/>
+    <text x="208" y="19.5" text-anchor="middle" fill="#67e8f9">NVENC + CUDA</text>
+
+    <rect x="280" y="0" width="134" height="30" rx="8" fill="#0c261f" stroke="#10b981" stroke-opacity="0.55"/>
+    <text x="347" y="19.5" text-anchor="middle" fill="#6ee7b7">VTT / ASS / PGS</text>
+
+    <rect x="424" y="0" width="136" height="30" rx="8" fill="#231a0c" stroke="#f59e0b" stroke-opacity="0.55"/>
+    <text x="492" y="19.5" text-anchor="middle" fill="#fcd34d">Stealth Anti-IDM</text>
+
+    <rect x="570" y="0" width="120" height="30" rx="8" fill="#171d2c" stroke="#64748b" stroke-opacity="0.6"/>
+    <text x="630" y="19.5" text-anchor="middle" fill="#e2e8f0">S3 / R2 · MIT</text>
+  </g>
+
+  <!-- Bottom engineering line -->
+  <text x="54" y="226" font-family="Consolas, Segoe UI, monospace" font-size="11.5" fill="#64748b">
+    Rust 2024 · Tauri v2 · React 19 · ECDH v3 Key Gateway · Private Vault Bucket · Parallel Batch + Upload · GitHub Updater
+  </text>
+</svg>

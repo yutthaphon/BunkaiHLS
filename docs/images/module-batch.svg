@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" rx="16" fill="#0a0e16"/>
+  <rect x="1" y="1" width="958" height="538" rx="15" stroke="#1f2d42" stroke-width="2"/>
+  <text x="40" y="54" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Unified Batch Queue · Parallel Transcode &amp; S3/R2 Upload</text>
+  <rect x="40" y="76" width="880" height="58" rx="10" fill="#111827" stroke="#26354d"/>
+  <text x="64" y="110" font-family="Consolas, monospace" font-size="12" fill="#93c5fd">Source Folder: 52 MKVs   ·   Output Root: /season_hls   ·   Auto-Upload: ON   ·   Cleanup After Upload: ON (Freed 41.2 GB)</text>
+  <rect x="40" y="156" width="880" height="72" rx="10" fill="#0d1e19" stroke="#10b981" stroke-opacity="0.55"/>
+  <text x="64" y="185" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">EP 01 · Uploaded &amp; Cleaned</text>
+  <text x="64" y="209" font-family="Consolas, monospace" font-size="11" fill="#6ee7b7">AV1 Stealth v2 · 52 files/shard · posterUrl exported · Freed 2.18 GB</text>
+  <rect x="740" y="179" width="150" height="26" rx="13" fill="#064e3b"/><text x="815" y="196" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#a7f3d0">DONE · 100%</text>
+  <rect x="40" y="242" width="880" height="72" rx="10" fill="#0f1d2e" stroke="#06b6d4" stroke-opacity="0.6"/>
+  <text x="64" y="271" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">EP 02 · Uploading to Cloudflare R2 (64 Workers)</text>
+  <rect x="64" y="286" width="630" height="10" rx="5" fill="#1e293b"/><rect x="64" y="286" width="460" height="10" rx="5" fill="#06b6d4"/>
+  <text x="720" y="295" font-family="Consolas, monospace" font-size="11.5" fill="#67e8f9">73% · 12.8 MB/s</text>
+  <rect x="40" y="328" width="880" height="72" rx="10" fill="#1b1a10" stroke="#f59e0b" stroke-opacity="0.55"/>
+  <text x="64" y="357" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">EP 03 · Transcoding Simultaneously on GPU (NVENC AV1)</text>
+  <rect x="64" y="372" width="630" height="10" rx="5" fill="#1e293b"/><rect x="64" y="372" width="315" height="10" rx="5" fill="#f59e0b"/>
+  <text x="720" y="381" font-family="Consolas, monospace" font-size="11.5" fill="#fcd34d">50% · 154 fps</text>
+  <rect x="40" y="414" width="880" height="72" rx="10" fill="#111827" stroke="#26354d"/>
+  <text x="64" y="443" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#cbd5e1">EP 04–52 · Queued · Pause / Resume / Restart Ready</text>
+  <text x="64" y="467" font-family="Consolas, monospace" font-size="11" fill="#64748b">Persisted across restarts · Cross-shard retry (MAX_RETRIES=8) · Per-episode overrides</text>
+</svg>
