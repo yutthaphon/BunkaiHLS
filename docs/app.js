@@ -85,8 +85,8 @@
     {
       id: "player",
       img: "images/module-player.svg",
-      titleEn: "bunkai-player v1.2.0 · Ambient Glow, Theater, Cast Receiver & AirPlay",
-      titleTh: "bunkai-player v1.2.0 · Ambient Glow, Theater, Cast Receiver และ AirPlay",
+      titleEn: "bunkai-player v1.3.0 · Direct MP4/WebM, Ambient Glow, Theater & Cast Receiver",
+      titleTh: "bunkai-player v1.3.0 · Direct MP4/WebM, Ambient Glow, Theater และ Cast Receiver",
       descEn:
         "Embeddable zero-dependency Web Component featuring built-in EMA-smoothed ambient canvas glow, standalone Theater Mode, Apple AirPlay, and a Custom Google Cast CAF Receiver Web App supporting Stealth v2 on TVs.",
       descTh:
